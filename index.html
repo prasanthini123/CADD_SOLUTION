@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CADSOLUTION</title>
+  <script src="https://kit.fontawesome.com/dbed6b6114.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="icon" href="images/pngegg (38).png">
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader"><img src="images/pngegg (38).png" alt="Building Logo"></div>
+    
+  </div>
+
+  <!-- HEADER with video -->
+  <header id="home">
+    <video autoplay muted loop>
+      <source src="images/bg-vdo.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+    <div class="overlay">
+      <div class="topbar">
+        <div class="logo" data-aos="fade-left">CAD<span>SOLUTION</span>.</div>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+      </div>
+      <div class="content">
+        <p data-aos="fade-right"> Mastering <span class="highlight">Mechanical, Electrical, and Plumbing</span> systems is the backbone of modern infrastructure</p>
+        <h1 data-aos="fade-left">CAD SOLUTION</h1>
+        <a href="#" class="btn" data-aos="zoom-in">Explore <i class="fas fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Side Navigation -->
+  <nav class="side-nav">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#service">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- About Section (NO video behind) -->
+   <br><br>
+  <div class="section-header">
+    <h1 data-aos="zoom-in">About Us</h1><br><br>
+  </div>
+  <br><br>
+  <section class="hero" id="about">
+    <div class="hero-left" data-aos="flip-left">
+      <h5>Hello</h5>
+      <h1>I'm Jonathan Doe<br>a product designer<br>based in Somewhere.</h1>
+      <p>I create digital experiences with passion for clean design and usability.</p>
+      <div class="btns">
+        <a href="#about" class="btn-dark">More About Me</a>
+        <a href="#contact" class="btn-outline">Get in Touch</a>
+        <a href="#cv" class="btn-outline">Get My CV</a>
+      </div>
+    </div>
+
+    <div class="hero-right" data-aos="flip-right" >
+      <div class="socials">
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-twitter"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-dribbble"></i></a>
+        <a href="#"><i class="bi bi-pinterest"></i></a>
+      </div>
+      <div class="scroll-down"><i class="bi bi-chevron-down"></i></div>
+    </div>
+  </section>
+
+ <br><br><br>
+<!-- services -->
+ <br><br>
+<div class="section-header">
+  <h1 data-aos="fade-down"
+  data-aos-easing="linear"
+  data-aos-duration="1500">Services</h1><br><br>
+  
+</div>
+<br><br>
+<div class="services-section" data-aos="fade-up" data-aos-duration="3000" id="service">
+  <div class="circle circle-1" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="0">
+    <div class="service-text">
+      <h2>Our Services</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad facilis rem quas porro iusto.</p>
+    </div>
+  </div>
+
+  <div class="circle circle-2" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="200">
+    <div class="service-card">
+      <span class="icon"><i class="ri-sparkling-2-line"></i></span>
+      <h3>Civil <br> Engineering</h3>
+      <p>We provide top-notch Civil design solutions to meet all your requirements.</p>
+      <a href="#" class="btn">READ MORE <i class="ri-arrow-right-line"></i></a>
+    </div>
+  </div>
+
+  <div class="circle circle-3" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="400">
+    <div class="service-card">
+      <span class="icon"><i class="ri-global-line"></i></span>
+      <h3>HVAC <br> Systems</h3>
+      <p>Reliable and energy-efficient HVAC systems for comfortable environments.</p>
+      <a href="#" class="btn">READ MORE <i class="ri-arrow-right-line"></i></a>
+    </div>
+  </div>
+
+  <div class="circle circle-4" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="600">
+    <div class="service-card">
+      <span class="icon"><i class="ri-image-line"></i></span>
+      <h3>Plumbing Solutions</h3>
+      <p>Professional plumbing services with advanced technology and efficiency.</p>
+      <a href="#" class="btn">READ MORE <i class="ri-arrow-right-line"></i></a>
+    </div>
+  </div>
+
+  <div class="circle circle-5" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="800">
+    <div class="service-card">
+      <span class="icon"><i class="ri-line-chart-line"></i></span>
+      <h3>Web Development</h3>
+      <p>Custom, responsive, and SEO-optimized websites, web apps, e-commerce platforms, and maintenance services.</p>
+      <a href="#" class="btn">READ MORE <i class="ri-arrow-right-line"></i></a>
+    </div>
+  </div>
+</div>
+
+<br><br><br><br>
+<!-- projects start -->
+
+<div class="section-header">
+  <h1 data-aos="fade-up">Projects</h1><br><br>
+ 
+</div>
+<br><br>
+<div class="containerrs" id="portfolio">
+
+<br><br><br><br><br><br>
+  <div class="slideshow-container" data-aos="zoom-in">
+    <div class="slides">
+      <!-- Example Card -->
+      <div class="project-card" >
+        <div class="project-image project-image-1" data-img="https://air-bender-lyart.vercel.app/assets/projects_assets/project_2.png">
+          <span>Nostalgic Waves</span>
+        </div>
+        <div class="project-content">
+          <h2>Nostalgic Waves</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio cumque nulla expedita, eligendi, nobis voluptatem esse facere hic eaque unde illo illum magni iusto ab temporibus laudantium doloremque quo. Odio!</p>
+          <a href="#" class="learn-more-btn"><i class="fas fa-arrow-right"></i> Learn More</a>
+        </div>
+      </div>
+
+      <!-- Repeat Cards -->
+      <div class="project-card">
+        <div class="project-image project-image-2" data-img="images/pexels-sombra084-7186528.jpg">
+          <span>Winter Wildlife</span>
+        </div>
+        <div class="project-content">
+          <h2>Winter Wildlife</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio cumque nulla expedita, eligendi, nobis voluptatem esse facere hic eaque unde illo illum magni iusto ab temporibus laudantium doloremque quo. Odio!</p>
+          <a href="#" class="learn-more-btn">
+          <i class="fas fa-arrow-right"></i> Learn More</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image project-image-2" data-img="images/pexels-sombra084-7186528.jpg">
+          <span>Winter Wildlife</span>
+        </div>
+        <div class="project-content">
+          <h2>Winter Wildlife</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio cumque nulla expedita, eligendi, nobis voluptatem esse facere hic eaque unde illo illum magni iusto ab temporibus laudantium doloremque quo. Odio!</p>
+          <a href="#" class="learn-more-btn">
+          <i class="fas fa-arrow-right"></i> Learn More</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image project-image-2" data-img="images/pexels-sombra084-7186528.jpg">
+          <span>Winter Wildlife</span>
+        </div>
+        <div class="project-content">
+          <h2>Winter Wildlife</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio cumque nulla expedita, eligendi, nobis voluptatem esse facere hic eaque unde illo illum magni iusto ab temporibus laudantium doloremque quo. Odio!</p>
+          <a href="#" class="learn-more-btn">
+          <i class="fas fa-arrow-right"></i> Learn More</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image project-image-2" data-img="images/pexels-sombra084-7186528.jpg">
+          <span>Winter Wildlife</span>
+        </div>
+        <div class="project-content">
+          <h2>Winter Wildlife</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio cumque nulla expedita, eligendi, nobis voluptatem esse facere hic eaque unde illo illum magni iusto ab temporibus laudantium doloremque quo. Odio!</p>
+          <a href="#" class="learn-more-btn">
+          <i class="fas fa-arrow-right"></i> Learn More</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image project-image-2" data-img="images/pexels-sombra084-7186528.jpg">
+          <span>Winter Wildlife</span>
+        </div>
+        <div class="project-content">
+          <h2>Winter Wildlife</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio cumque nulla expedita, eligendi, nobis voluptatem esse facere hic eaque unde illo illum magni iusto ab temporibus laudantium doloremque quo. Odio!</p>
+          <a href="#" class="learn-more-btn">
+          <i class="fas fa-arrow-right"></i> Learn More</a>
+        </div>
+      </div>
+      
+      <div class="project-card">
+        <div class="project-image project-image-2" data-img="images/pexels-sombra084-7186528.jpg">
+          <span>Winter Wildlife</span>
+        </div>
+        <div class="project-content">
+          <h2>Winter Wildlife</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio cumque nulla expedita, eligendi, nobis voluptatem esse facere hic eaque unde illo illum magni iusto ab temporibus laudantium doloremque quo. Odio!</p>
+          <a href="#" class="learn-more-btn">
+          <i class="fas fa-arrow-right"></i> Learn More</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image project-image-2" data-img="images/pexels-sombra084-7186528.jpg">
+          <span>Winter Wildlife</span>
+        </div>
+        <div class="project-content">
+          <h2>Winter Wildlife</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio cumque nulla expedita, eligendi, nobis voluptatem esse facere hic eaque unde illo illum magni iusto ab temporibus laudantium doloremque quo. Odio!</p>
+          <a href="#" class="learn-more-btn">
+          <i class="fas fa-arrow-right"></i> Learn More</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image project-image-2" data-img="images/pexels-sombra084-7186528.jpg">
+          <span>Winter Wildlife</span>
+        </div>
+        <div class="project-content">
+          <h2>Winter Wildlife</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio cumque nulla expedita, eligendi, nobis voluptatem esse facere hic eaque unde illo illum magni iusto ab temporibus laudantium doloremque quo. Odio!</p>
+          <a href="#" class="learn-more-btn">
+          <i class="fas fa-arrow-right"></i> Learn More</a>
+        </div>
+      </div>
+    </div>
+    <!-- Arrows -->
+    <a class="prev">&#10094;</a>
+    <a class="next">&#10095;</a>
+  </div>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <img src="" alt="Zoomed Image">
+</div>
+
+<!-- projects end -->
+
+<!-- contact -->
+
+<br><br>
+<div class="section-header">
+  <h1 data-aos="zoom-in">Get Touch</h1><br><br>
+  
+</div>
+<div class="contain" id="contact">
+  <!-- Info Cards -->
+  <div class="info-cards">
+    <div class="info-card" data-aos="zoom-in-right">
+      <i class="fas fa-map-marker-alt"></i>
+      <h3>Our Main Office</h3>
+      <p>Some St, Broadway St, New York, NY 10001</p>
+    </div>
+    <div class="info-card" data-aos="zoom-in-up">
+      <i class="fas fa-phone"></i>
+      <h3>Phone Number</h3>
+      <p>(212) 987-6540<br>(212) 123-4567 (Fax line)</p>
+    </div>
+   
+    <div class="info-card" data-aos="zoom-in-left">
+      <i class="fas fa-envelope"></i>
+      <h3>Email</h3>
+      <p>hello@domain.com</p>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="contact-form" data-aos="zoom-in-down">
+    <div class="form">
+      <input type="email" placeholder="Your Email">
+      <input type="text" placeholder="Your Name">
+      <textarea rows="4" placeholder="Your Message"></textarea>
+      <button type="submit">Submit</button>
+    </div>
+    <div class="contact-text">
+      <h2>Get in Touch</h2>
+      <p>We can ensure reliability, low cost fares and most important, with safety and comfort in mind.</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec convallis nec mauris eu gravida.</p>
+      <div id="socialss">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- map -->
+
+
+<iframe  data-aos="fade-up" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3917.067564394451!2d79.38677307369387!3d10.958268989201745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a552d56e56bd003%3A0xfd8c91f84d7d1364!2sCADPOINT%20KUMBAKONAM!5e0!3m2!1sen!2sin!4v1757065268454!5m2!1sen!2sin" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+<!-- footer -->
+
+
+ <!-- Newsletter Section -->
+ <section class="newsletter">
+  <h2 data-aos="zoom-in">GET UPDATE FROM ANYWHERE</h2>
+  <p data-aos="fade-up">Bearing Void gathering light light his eavening unto dont afraid</p>
+  <form data-aos="zoom-in">
+    <input type="email" placeholder="Enter your email">
+    <button type="submit">Subscribe Now</button>
+  </form>
+</section>
+
+<!-- Footer Section -->
+<footer>
+  <div class="footer-container">
+    <div class="mission" data-aos="fade-left">
+      <h3>Our Mission</h3>
+      <p>So seed seed green that winged cattle in. Gathering thing made fly you’re no divided deep moved us.</p>
+      <p>So seed seed green that winged cattle in. Gathering thing made fly you’re no divided deep moved.</p>
+    </div>
+
+    <div class="quick-links" data-aos="zoom-in">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#" data-aos="zoom-in">Home</a></li>
+        <li><a href="#" data-aos="zoom-in">Service</a></li>
+        <li><a href="#" data-aos="zoom-in">Portfolio</a></li>
+        <li><a href="#" data-aos="zoom-in">Contact</a></li>
+      </ul>
+    </div>
+
+    <div data-aos="zoom-in">
+      <h3>Gallery</h3>
+      <div class="gallery">
+        <img src="https://tem-ac.com/wp-content/uploads/2021/10/mep-service-mechanicaleng-600x496.jpg" alt="Gallery">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.V6nmUZgPpZLRCx5KQF68CQHaFj?w=800&h=600" alt="Gallery">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.GkxUVTrQMa5UtV1XmxyIJgHaDe?w=1170&h=550" alt="Gallery">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.xmoXQxBqsLDfsL11lwPcrAHaEL?w=1200&h=676" alt="Gallery">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.OCsoPCZ6AfvK02sDJ_u3VQHaFK?w=640&h=446" alt="Gallery">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.hBZjTux2wav3DbByVXV0xwHaDq?w=918&h=454" alt="Gallery">
+      </div>
+    </div>
+
+    <div class="contact-infoo" data-aos="fade-right">
+      <h3>Contact Us</h3>
+      <p><i class="fa-solid fa-location-dot"></i> 123, Main Street, Your City</p>
+      <p><i class="fa-solid fa-phone"></i> +123 456 7890</p>
+      <p><i class="fa-solid fa-envelope"></i> free@infoexample.com</p>
+      <p><i class="fa-solid fa-globe"></i> www.infoexample.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom" data-aos="fade-up">
+    Copyright ©2022 All rights reserved | This template is made by 
+    <a href="#" style="color:#4f46e5;">cadpoint</a>
+  </div>
+</footer>
+
+
+
+<script src="script.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init();
+</script>
+</body>
+</html>
